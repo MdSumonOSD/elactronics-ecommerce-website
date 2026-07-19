@@ -1,0 +1,427 @@
+/* RESET AND CODE COMMON CODE TSARTS */
+:root {
+   --primary-color: green;
+   --primary-color: rgba(40, 117, 40, 0.973);
+   --padding: 0.5rem;
+   --transition: all 0.3s;
+   --moz-box-direction: 0.6rem;
+   --box-shadow: 0.1rem 0.2rem 0.8rem rgba(255, 255, 255, 0.438);
+}
+* {
+   box-sizing: border-box;
+   list-style-type: none;
+   margin: 0;
+   padding: 0;
+   outline: none;
+   text-decoration: none;
+}
+html {
+   scroll-behavior: smooth;
+}
+img {
+   width: 100%;
+   height: auto;
+}
+.flex-center {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.flex-space-around {
+   display: flex;
+   justify-content: space-around;
+   align-items: center;
+}
+.btn {
+   border: none;
+   padding: var(--padding);
+   cursor: pointer;
+   text-transform: uppercase;
+   transition: var(--transition);
+}
+.btn:hover {
+   background-color: var(--primary-color);
+}
+.card {
+   box-shadow: var(--box-shadow);
+   transition: var(--transition);
+   padding: var(--padding);
+   border-radius: 10PX;
+   background-color: rgb(202, 197, 197);
+}
+.card:hover {
+   box-shadow: 0.1rem 0.1rem 0.2rem 0.1rem  rgb(200, 202, 204);
+}
+.hr-design {
+   margin: 0.5rem 0;
+}
+.dot {
+   height: 1.5rem;
+   width: 1.5rem;
+   border-radius: 50%;
+   display: inline-block;
+}
+.green {
+   background-color: green;
+}
+.black {
+   background-color: black;
+}
+.red {
+   background-color: red;
+}
+/* RESET AND CODE COMMON CODE ENDS */
+
+/* navbar starts here */
+#menu-icon {
+   display: none;
+}
+nav {
+   font-family: popipons;
+   font-size: 1.2rem;
+   position: sticky;
+   top: 0;
+   left: 0;
+   z-index: 100;
+}
+.nav-upper {
+   min-height: 10vh;
+   background-color: rgb(4, 184, 4);
+   padding: 1rem 0;
+}
+.nav__list {
+   transition: var(--transition);
+}
+.nav__list:hover {
+   text-decoration: overline;
+   color: black;
+}
+.nav__link {
+   color: white;
+}
+.nav__link:hover {
+   color: black;
+}
+.profile-icon {
+   width: 3rem;
+   height: 3rem;
+   border-radius: 50%;
+   border: solid 1px white;
+   filter: saturate(0);
+   transition: var(--transition);
+}
+.profile-icon:hover {
+   filter: saturate(1);
+}
+
+.nav-lower {
+   min-height: 10vh;
+   background-color: var(--primary-color);
+   font-weight: bolder;
+}
+.nav__brand {
+   font-size: 2rem;
+}
+/* pagination starts here */
+.pagination {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.pagination__btn {
+   border-width: 1px 1px 1px;
+   border-style: solid;
+}
+/* pagination starts here */
+
+/* prodcut details starts here */
+.product__details-left { 
+   flex: 1;
+}
+.product__details-right img { 
+   height: 20rem;
+   width: 20rem;
+}
+.product__details-right { 
+   flex: 1;
+   display: flex;
+   flex-direction: column;
+   gap: 0.4rem;
+}
+/* prodcut details ends here */
+/* navbar ends here */
+
+/* cart design starts here */
+.cart {
+   padding: 0.5rem;
+   gap: 1rem;
+}
+.cart .card {
+   margin-bottom: 1rem;
+}
+.cart__items {
+   flex: 1;
+}
+.cart__items-heading{
+   background-color: rgb(245, 242, 242);
+}
+
+.cart__items {
+   background-color: gainsboro;
+}
+.cart__items-action {
+   margin-top: 1rem;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+.cart__item input {
+   flex: 0.1;
+}
+.cart__items-img {
+   flex: 0.2;
+   width: 15rem;
+   height: 10rem;
+}
+.cart__payment {
+   flex: 1;
+}
+.cart__payment-summary > div {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   margin: 1rem 0;
+}
+.cart__payment-btn {
+   width: 100%;
+}
+.cart__payment-methods > h2 {
+   text-align: center;
+   margin: 1rem;
+}
+.cart__payment-methods > div {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.form-btn-field {
+   padding: var(--padding);
+}
+.contact-btn {
+   width: 30%;
+   border-radius: 0.3rem;
+}
+/* cart design ends here */
+
+/* registsetr starts here */
+.register, .login {
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   gap: 3rem;
+   min-height: 60vh;
+   font-weight: bolder;
+}
+.register .card, .login .card {
+   width: 45rem;
+}
+.form {
+   flex: 1;
+   display: flex;
+   flex-direction: column;
+   gap: 1rem;
+}
+.form-control label {
+   flex: 0.1;
+   text-align: left;
+}
+.form-control input, textarea {
+   flex: 0.9;
+   padding: var(--padding);
+   border: 1px solid black;  
+}
+.form-control textarea {
+   resize: none;
+   height: 12vh;
+}
+/* registsetr starts here */
+
+/* profile starts here */
+.profile {
+   display: flex;
+   justify-content: center;
+   flex-direction: column;
+   align-items: center;
+}
+.profile-cart:hover {
+   box-shadow: 0.3rem 0.2rem 0.7rem rgb(4, 184, 4);
+}
+.profile h2 {
+   margin-bottom: 1.5rem;
+}
+.profile-cart {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+   background-color: rgb(218, 217, 217);
+   padding: 0.3rem;
+   gap: 1rem;
+   border-radius: 0.5rem;
+}
+.profile-img {
+   width: 30%;
+   border: 1px solid black;
+   border-radius: 100%;
+}
+
+/* .contact-section .section-title {
+   text-align: center;
+   margin-bottom: 1rem;
+}
+.card {
+   display: flex;
+   
+}
+/* contact strats here */
+.contact-section {
+   min-height: 53vh;
+}
+.contact-address {
+   display: flex;
+   flex-direction: column;
+}
+.contact-address {
+   flex: 1;
+   gap: 2rem;
+} 
+.contact__map {
+   width: 80%;
+}
+/* contact ends here */
+
+/* profile starts here */
+
+/* header starts here */
+.header {
+   padding: 4rem 0;
+   height: 80vh;
+   background: url(projectImg/timothy-cohen--LD-rC4ru6g-unsplash.jpg)no-repeat center;
+   background-size: cover;
+   background-attachment: fixed;
+}
+.banner {
+   width: 100%;
+   height: 100%;
+   flex-direction: column;
+}
+.banner__list {
+   font-size: 4rem;
+   color: gold;
+   padding: 1rem;
+   border-radius: 0.6rem;
+}
+.features {
+   width: 100%;
+}
+.feature {
+   background-color: rgba(40, 117, 40, 0.788);
+   color: white;
+   padding: 1rem;
+   border-radius: 0.5rem;
+   width: 15rem;
+   flex-direction: column;
+   gap: 1rem;
+}
+.feature i {
+   font-size: 1ren;
+}
+/* header starts here */
+
+/* MAIN STARTS HERE */
+main {
+   padding: 4rem 0;
+   min-height: 80vh;
+}
+.sidebar {
+   flex: 1;
+   display: flex;
+   padding: var(--padding);
+   flex-direction: column;
+   gap: 1rem;
+   align-self: flex-start;
+}
+.main-content {
+   flex: 3;
+}
+.actions__sort select, input {
+   padding: var(--padding);
+}
+.actions__sort input {
+   width: 15rem;
+}
+.actions__search button {
+   margin-right: -0.3rem;
+   border: 1px solid;
+   padding: var(--padding);
+}
+
+.products {
+   display: grid;
+   grid-template-columns: repeat(3, minmax(0,1fr));
+   gap: 2rem;
+   padding: 2rem;
+}
+.product {
+   position: relative;
+}
+.badge {
+   position: absolute;
+   top: 0;
+   left: 0;
+   padding: 4px 8px;
+   background: green;
+   color: white;
+   border-radius: 5px;
+   text-align: center;
+   z-index: 10;
+}
+.product__img {
+   width: 100%;
+   height: 15rem;
+   filter: saturate(0);
+   transition: var(--transition);
+}
+.product__img:hover {
+   filter: saturate(1);
+}
+.produtc__body {
+   padding: var(--padding);
+   display: flex;
+   flex-direction: column;
+   gap: 0.5rem;
+}
+.loren-more {
+   color: green;
+}
+
+/* MAIN STARTS HERE */
+
+/* footer starts here */
+.footer {
+   padding: 1rem;
+   background-color: rgb(4, 184, 4);
+   min-height: 10vh;
+   color: white;
+   font-size: 1.1rem;
+}
+.btn-subscribe {
+   margin-left: -5px;
+}
+.footer__input {
+   border: none;
+   padding: var(--padding);
+   width: 20rem;
+}
+/* footer ends here */

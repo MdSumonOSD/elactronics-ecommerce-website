@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <meta name="description" content="this is an ecommerce project for making sumon express">
+    <meta/>
+    <link rel="stylesheet" href="style.css">
+    <title>Ecommerce project</title>
+    <link rel="stylesheet" href="responsive.css">
+    <!-- font awesome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- font awesome cdn -->
+</head>
+<body>
+    <!-- navbar starts here -->
+    <i class="fa-solid fa-bars fa-2x" id="menu-icon"></i>
+    <nav id="menu" class="hidden">
+        <ul class="nav-upper flex-space-around">
+            <li class="nav__list">
+                <a href="index.html" 
+                class="nav__link">Home</a>
+            </li>
+            <li class="nav__list">
+                <a href="register.html" 
+                class="nav__link">Register</a>
+            </li>
+            <li class="nav__list">
+                <a href="login.html" 
+                class="nav__link">Login</a>
+            </li>
+            <li class="nav__list">
+                <a href="index.html" 
+                class="nav__link">Logout</a>
+            </li>
+            <li class="nav__list">
+                <a href="contact.html" 
+                class="nav__link">Contact</a>
+            </li>
+            <li class="nav__list">
+              <a href="profile.html" 
+                class="nav__list">
+                <img class="profile-icon" src="projectImg/Screenshot_2026-06-23_151450-removebg-preview.png" alt="profile img">
+              </a>
+            </li>
+        </ul>
+        <ul class="nav-lower flex-space-around">
+            <li class="nav__list">
+                <a href="index.html" class="nav__brand nav__link">Sumon Express</a>
+            </li>
+            <li class="nav__list">
+                <a href="index.html" class="nav__link">
+                    <span><i class="fa-solid fa-cart-shopping"></i></span>
+                    Card 2 products - $124.40
+                </a>
+            </li>
+        </ul>
+    </nav>
+    <!-- navbar ends here -->
+    <!-- header starts here -->
+    <header class="header">
+        <div class="banner flex-space-around">
+            <marquee class="banner__list" behavior="" direction="">50% Sales going on</marquee>
+            <div class="features flex-space-around">
+                <article class="feature flex-center">
+                    <i class="fa-solid fa-truck-fast"></i>
+                    <h3>Shippng within 7 days</h3>
+                </article>
+                <article class="feature flex-center">
+                    <i class="fa-brands fa-weixin"></i>
+                    <h3>Support 24/7</h3>
+                </article>
+                <article class="feature flex-center">
+                    <i class="fa-regular fa-credit-card"></i>
+                    <h3>Safe payment</h3>
+                </article>
+            </div>
+        </div>
+    </header>
+    <!-- header ends here -->
+    <!-- main containt starts here -->
+    <main class="flex-center">
+        <div class="sidebar">
+            <section class="categoris-section">
+                <h3 class="section-title">Cregories</h3>
+                <ul class="list">
+                    <li class="list__item">
+                        <label for="phone">
+                            <input type="checkbox" name="phone" id="phone" value="phone">
+                            Phone
+                        </label>
+                    </li>
+                    <li class="list__item">
+                        <label for="tablest">
+                            <input type="checkbox" name="tablest" id="tablest" value="tablest">
+                            Tablest
+                        </label>
+                    </li>
+                    <li class="list__item">
+                        <label for="talivisions">
+                            <input type="checkbox" name="talivisions" id="talivisions" value="talivisions">
+                            Talivisions
+                        </label>
+                    </li>
+                    <li class="list__item">
+                        <label for="computers">
+                            <input type="checkbox" 
+                             name="computers" 
+                               id="computers" 
+                            value="computers">
+                            Computers
+                        </label>
+                    </li>
+                    <li class="list__item">
+                        <label for="headphones">
+                            <input type="checkbox" 
+                             name="headphones" 
+                               id="headphones" 
+                            value="headphones">
+                            Headphones 
+                        </label>
+                    </li>
+                </ul>
+            </section>
+            <section class="price-section">
+                <h3 class="section-title">Price Range</h3>
+                <ul class="list">
+                    <li class="list__item">
+                        <label for="price1">
+                            <input type="radio" name="price" id="price1" value="[0,20]">
+                            $0-$20
+                        </label>
+                    </li>
+                    <li class="list__item">
+                        <label for="price2">
+                            <input type="radio" name="price" id="price2" value="[51,100]">
+                            $51-$100
+                        </label>
+                    </li>
+                    <li class="list__item">
+                        <label for="price3">
+                            <input type="radio" name="price" id="price3" value="[53,121]">
+                            $53-$121
+                        </label>
+                    </li>
+                    <li class="list__item">
+                        <label for="price4">
+                            <input type="radio" name="price" id="price4" value="[101,500]">
+                            $101-$500
+                        </label>
+                    </li>
+                    <li class="list__item">
+                        <label for="price5">
+                            <input type="radio" name="price" id="price5" value="[101,500]">
+                            $104-$400
+                        </label>
+                    </li>
+                    <li class="list__item">
+                        <label for="price5">
+                            <input type="radio" name="price" id="price5" value="[501+]">
+                            $501+
+                        </label>
+                    </li>
+                </ul>
+            </section>
+            <section class="Shippng-section">
+                <h3 class="section-title">Shippng Options</h3>
+                <ul class="list">
+                    <li class="list__item">
+                        <label for="free">
+                            <input type="radio" name="shippng" id="free" value="free">
+                            Free
+                        </label>
+                    </li>
+                    <li class="list__item">
+                        <label for="paid">
+                            <input type="radio" name="shippng" id="free" value="paid">
+                            Paid
+                        </label>
+                    </li>
+                </ul>
+            </section>
+        </div>
+        <div class="main-content">
+            <section class="actions flex-space-around">
+                <div class="actions__sort">
+                    <label for="sort">Sort By:</label>
+                        <select name="sort" id="sost">
+                        <option value="sold">Most sold first</option>
+                        <option value="rating">Most rated first</option>
+                        <option value="price">Cheapest first</option>
+                        <option value="arrival">Newest first</option>
+                        <option value="discount">Biggest discount</option>
+                    </select>                  
+                </div>
+                <div class="actions__search">
+                    <input type="text" placeholder="Search product">
+                    <button class="btn">
+                        <i class="fa-brands fa-sistrix"></i>
+                    </button>
+                </div>
+            </section>
+            <!-- product section starts here -->
+                <section class="products">
+                    <article class="product card">
+                        <div class="badge">
+                            <span>4 is stock</span>
+                            <hr>
+                            <span>10 sold</span>                         
+                        </div>
+                        <img class="product__img" src="projectImg/headphone1.jpg" alt="product1">
+                        <div class="produtc__body">
+                            <h3 class="product__name">Sony v-4 Headphone</h3>
+                            <p>
+                                <span class="dot green"></span>
+                                <span class="dot black"></span>
+                                <span class="dot red"></span>
+                            </p>                          
+                            <p class="product__description">
+                                Heres a short, original English poem crafted just for you gentle lyrical and beautiful Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                                🌸 <a href="/profile.html" class="loren-more">Learn More</a>
+                            </p>
+                            <h4 class="product__price">$225.99</h4>
+                            <p class="product__rating">Rating: 4.5/5</p>
+                            <button class="btn product__button">Add To CarT</button>                        
+                        </div>
+                    </article>
+                    <article class="product card">
+                        <div class="badge">
+                            <span>2 is stock</span>
+                            <hr>
+                            <span>9 sold</span>
+                        </div>
+                        <img class="product__img" src="projectImg/headphone4.jpg" alt="product2">
+                        <div class="produtc__body">
+                            <h3 class="product__name">Apple smart glass</h3>
+                            <p>
+                                <span class="dot green"></span>
+                                <span class="dot black"></span>
+                                <span class="dot red"></span>
+                            </p>                           
+                            <p class="product__description">
+                                Heres a short, original English poem crafted just for you gentle lyrical and beautiful Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                                🌸 <a href="/profile.html" class="loren-more">Learn More</a>
+                            </p>
+                            <h4 class="product__price">$315.109</h4>
+                            <p class="product__rating">Rating: 5.3/5</p>
+                            <button class="btn product__button">Add To CarT</button>                        
+                        </div>
+                    </article>
+                    <article class="product card">
+                        <div class="badge">
+                            <span>3 is stock</span>
+                            <hr>
+                            <span>12 sold</span>
+                        </div>
+                        <img class="product__img" src="projectImg/sanglaass5.jpg" alt="product3">
+                        <div class="produtc__body">
+                            <h3 class="product__name">Apple smart watch</h3>
+                            <p>
+                                <span class="dot green"></span>
+                                <span class="dot black"></span>
+                                <span class="dot red"></span>
+                            </p>                           
+                            <p class="product__description">
+                                Heres a short, original English poem crafted just for you gentle lyrical and beautiful Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                                🌸 <a href="/profile.html" class="loren-more">Learn More</a>
+                            </p>
+                            <h4 class="product__price">$255.103</h4>
+                            <p class="product__rating">Rating: 3.7.3/5</p>
+                            <button class="btn product__button">Add To CarT</button>                        
+                        </div>
+                    </article>
+                    <article class="product card">
+                        <div class="badge">
+                            <span>8 is stock</span>
+                            <hr>
+                            <span>13
+                                 sold</span>
+                        </div>
+                        <img class="product__img" src="projectImg/ipot6.jpg" alt="product1">
+                        <div class="produtc__body">
+                            <h3 class="product__name">Sony v-4 Headphone</h3>
+                            <p>
+                                <span class="dot green"></span>
+                                <span class="dot black"></span>
+                                <span class="dot red"></span>
+                            </p>                          
+                            <p class="product__description">
+                                Heres a short, original English poem crafted just for you gentle lyrical and beautiful Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                                🌸 <a href="/profile.html" class="loren-more">Learn More</a>
+                            </p>
+                            <h4 class="product__price">$825.99</h4>
+                            <p class="product__rating">Rating: 6.9/5</p>
+                            <button class="btn product__button">Add To CarT</button>                        
+                        </div>
+                    </article>
+                    <article class="product card">
+                        <div class="badge">
+                            <span>2 is stock</span>
+                            <hr>
+                            <span>9 sold</span>
+                        </div>
+                        <img class="product__img" src="projectImg/headphone2.jpg" alt="product2">
+                        <div class="produtc__body">
+                            <h3 class="product__name">Apple smart glass</h3>
+                            <p>
+                                <span class="dot green"></span>
+                                <span class="dot black"></span>
+                                <span class="dot red"></span>
+                            </p>                          
+                            <p class="product__description">
+                                Heres a short, original English poem crafted just for you gentle lyrical and beautiful Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                                🌸 <a href="/profile.html" class="loren-more">Learn More</a>
+                            </p>
+                            <h4 class="product__price">$315.109</h4>
+                            <p class="product__rating">Rating: 5.3/5</p>
+                            <button class="btn product__button">Add To CarT</button>                        
+                        </div>
+                    </article>
+                    <article class="product card">
+                        <div class="badge">
+                            <span>3 is stock</span>
+                            <hr>
+                            <span>12 sold</span>
+                        </div>
+                        <img class="product__img" src="projectImg/headphone3.jpg" alt="product3">
+                        <div class="produtc__body">
+                            <h3 class="product__name">Apple smart watch</h3>
+                            <p>
+                                <span class="dot green"></span>
+                                <span class="dot black"></span>
+                                <span class="dot red"></span>
+                            </p>                          
+                            <p class="product__description">
+                                Heres a short, original English poem crafted just for you gentle lyrical and beautiful Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                                🌸 <a href="/profile.html" class="loren-more">Learn More</a>
+                            </p>
+                            <h4 class="product__price">$255.103</h4>
+                            <p class="product__rating">Rating: 3.7.3/5</p>
+                            <button class="btn product__button">Add To CarT</button>                        
+                        </div>
+                    </article>
+                </section>
+            <!-- product section starts here -->
+             <div class="pagination">
+                <button class="btn pagination__btn">
+                    <i class="fa-solid fa-angle-left"></i>
+                </button>
+                <button class="btn pagination__btn">2</button>
+                <button class="btn pagination__btn">3</button>
+                <button class="btn pagination__btn">4</button>
+                <button class="btn pagination__btn">5</button>
+                <button class="btn pagination__btn">6</button>
+                <button class="btn pagination__btn">7</button>
+                <button class="btn pagination__btn">8</button>
+                <button class="btn pagination__btn">9</button>
+                <button class="btn pagination__btn">10</button>
+                <button class="btn pagination__btn">...</button>
+                <button class="btn pagination__btn">50</button>
+                <button class="btn pagination__btn">
+                    <i class="fa-solid fa-angle-right"></i>
+                </button>
+             </div>
+        </div>
+    </main>
+    <!-- main containt starts here -->
+    <!-- footer starts here -->
+    <footer class="footer flex-space-around">
+        <div class="flex-space-around">
+            <label for="subscribe">Subscribe to Newsletter: </label>
+            <input type="email" id="subscribe" name="subscribe" class="footer__input" placeholder="Your Email Address">
+            <button class="btn btn-subscribe">Subscribe</button>
+        </div>
+        <div>
+            &copy; Copyright 2026 Sumon Express All right rserved
+        </div>
+    </footer>
+    <!-- footer ends here -->
+    <script src="./script/index.js"></script>
+</body>
+</html>
